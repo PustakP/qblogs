@@ -24,11 +24,21 @@ Reference deployment: **https://blog.pustak.fun**
 
 ## Screenshots
 
-> _Placeholder — add screenshots of your deployment here._
+**Timeline feed — `x-dark` (default theme)**
 
-| Feed (x-dark) | Feed (old-twitter) | Post + comments | Admin |
-|---|---|---|---|
-| _todo_ | _todo_ | _todo_ | _todo_ |
+![Timeline feed in the x-dark theme](docs/screenshots/feed-x-dark.png)
+
+**Timeline feed — `old-twitter` theme**
+
+![Timeline feed in the old-twitter theme](docs/screenshots/feed-old-twitter.png)
+
+**Post permalink with comment thread (`x-dark`)** — named visitors with avatar colors, "Anonymous" fallback, relative timestamps
+
+![Post detail with comment thread in the x-dark theme](docs/screenshots/post-detail-x-dark.png)
+
+**Mobile feed (`x-dark`, 390px)** — sidebar collapses to a top bar
+
+![Mobile feed in the x-dark theme](docs/screenshots/feed-mobile-x-dark.png)
 
 ## Tech stack
 
