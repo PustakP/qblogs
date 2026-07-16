@@ -1,0 +1,30 @@
+/* ==========================================================================
+ * qblogs — USER CUSTOM CSS
+ * This file is loaded AFTER all built-in styles (see app/layout.tsx), so
+ * anything you write here wins over the defaults at equal specificity.
+ * It is also a great place to tweak or override theme variables.
+ *
+ * Examples (uncomment to use):
+ * ========================================================================== */
+
+/* Make the accent color purple in every theme: */
+/*
+:root {
+  --accent: #8b5cf6;
+  --accent-hover: #7c3aed;
+}
+*/
+
+/* Give the x-dark theme a slightly blue-tinted background: */
+/*
+[data-theme="x-dark"] {
+  --bg: #05070d;
+}
+*/
+
+/* Wider timeline: */
+/*
+main {
+  max-width: 680px !important;
+}
+*/

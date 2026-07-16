@@ -1,0 +1,49 @@
+/* ---------------------------------------------------------------------------
+ * qblogs theme definitions.
+ * Every theme is a [data-theme="..."] block of CSS custom properties.
+ * To add a theme: copy a block, give it a new id, tweak the values, then add
+ * one line to the registry in src/lib/themes.ts. No other changes required.
+ *
+ * End users can override ANY of this without touching source by editing
+ * public/custom.css (loaded after all built-in styles).
+ * ------------------------------------------------------------------------ */
+
+/* Theme 1 — x-dark (DEFAULT). Modern X/Twitter "lights out". */
+:root,
+[data-theme="x-dark"] {
+  color-scheme: dark;
+  --bg: #000000;
+  --bg-secondary: #16181c;
+  --border: #2f3336;
+  --text: #e7e9ea;
+  --text-secondary: #71767b;
+  --accent: #1d9bf0;
+  --accent-hover: #1a8cd8;
+  --accent-contrast: #ffffff;
+  --danger: #f4212e;
+  --like: #f91880;
+  --card: #16181c;
+  --radius: 15px;
+  --radius-button: 9999px;
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+}
+
+/* Theme 2 — old-twitter. 2012-era Twitter: light, sky-blue chrome, friendly. */
+[data-theme="old-twitter"] {
+  color-scheme: light;
+  --bg: #e8f4f8;
+  --bg-secondary: #f5f8fa;
+  --border: #b8d4e0;
+  --text: #333333;
+  --text-secondary: #7a8b99;
+  --accent: #0084b4;
+  --accent-hover: #006e99;
+  --accent-contrast: #ffffff;
+  --danger: #dd2e44;
+  --like: #e0245e;
+  --card: #ffffff;
+  --radius: 8px;
+  --radius-button: 6px;
+  --font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
